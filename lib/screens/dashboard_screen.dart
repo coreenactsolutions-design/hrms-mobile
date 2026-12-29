@@ -127,7 +127,7 @@ class DashboardScreen extends StatelessWidget {
               const _SectionTitle('Leave balance'),
               const SizedBox(height: 8),
               SizedBox(
-                height: 108,
+                height: 124,
                 child: ListView.separated(
                   scrollDirection: Axis.horizontal,
                   itemCount: balances.length,
@@ -379,7 +379,7 @@ class _BalanceCard extends StatelessWidget {
           ),
           Text(
             balance.available.toStringAsFixed(balance.available == balance.available.roundToDouble() ? 0 : 1),
-            style: const TextStyle(fontSize: 26, fontWeight: FontWeight.w800),
+            style: const TextStyle(fontSize: 24, fontWeight: FontWeight.w800),
           ),
           Text('days left', style: TextStyle(color: Colors.grey.shade600, fontSize: 11)),
         ],
